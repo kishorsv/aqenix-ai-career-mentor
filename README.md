@@ -238,6 +238,10 @@ AQENIX AI Career Mentor is designed with a clean, responsive, and modern interfa
 
 AQENIX AI Career Mentor aims to become an all-in-one AI career development platform that enables learners and professionals worldwide to discover their potential, build industry-ready skills, and achieve long-term career success through intelligent technology.
 
+🚀 Live Demo
+
+AQENIX AI Career Mentor: https://aqenix-ai-career-mentor.lovable.app
+
 ---
 
 # ⭐ Why Choose AQENIX AI Career Mentor?
